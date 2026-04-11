@@ -3,573 +3,167 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jumia Nigeria 首饰竞店拆解报告</title>
-  <meta name="description" content="Jumia Nigeria 首饰类高曝光店铺拆解报告，涵盖主卖方向、价格带、标题风格、核心卖点、视觉风格与可借鉴动作。" />
-  <meta property="og:title" content="Jumia Nigeria 首饰竞店拆解报告" />
-  <meta property="og:description" content="帮助理解 Jumia Nigeria 首饰类高曝光卖家的货盘结构、卖点表达与可执行借鉴点。" />
-  <meta property="og:type" content="website" />
+  <title>Jumia Nigeria 首饰研究导航</title>
+  <meta name="description" content="Jumia Nigeria 首饰研究导航页，包含竞店拆解报告与亚马逊候选爆品清单。" />
   <style>
     :root {
-      --bg: #f5f7fb;
-      --panel: rgba(255,255,255,0.82);
-      --panel-strong: #ffffff;
-      --text: #172033;
-      --muted: #62708a;
-      --line: rgba(23, 32, 51, 0.08);
-      --accent: #d89b19;
-      --accent-soft: rgba(216,155,25,0.12);
-      --blue-soft: rgba(50, 115, 220, 0.1);
-      --green-soft: rgba(48, 176, 120, 0.12);
-      --shadow: 0 18px 48px rgba(20, 32, 58, 0.08);
-      --radius: 22px;
+      --bg: #0b1020;
+      --panel: rgba(255,255,255,0.08);
+      --text: #f5f7fb;
+      --muted: #aab3c5;
+      --line: rgba(255,255,255,0.1);
+      --gold: #f6c453;
+      --blue: #7db3ff;
+      --green: #7ad9a7;
+      --shadow: 0 24px 60px rgba(0,0,0,0.35);
     }
-
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top left, rgba(216,155,25,0.12), transparent 26%),
-        radial-gradient(circle at top right, rgba(50,115,220,0.08), transparent 24%),
-        linear-gradient(180deg, #f8fafc 0%, #f3f6fb 100%);
+        radial-gradient(circle at top left, rgba(246,196,83,0.14), transparent 24%),
+        radial-gradient(circle at top right, rgba(125,179,255,0.14), transparent 20%),
+        linear-gradient(180deg, #0b1020 0%, #0e152b 100%);
       min-height: 100vh;
     }
-
-    .container {
-      width: min(1320px, calc(100% - 32px));
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
       margin: 0 auto;
-      padding: 28px 0 56px;
+      padding: 34px 0 56px;
     }
-
     .hero {
-      background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(255,255,255,0.78));
-      border: 1px solid rgba(255,255,255,0.72);
+      background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05));
+      border: 1px solid var(--line);
       border-radius: 28px;
-      padding: 34px;
+      padding: 36px;
       box-shadow: var(--shadow);
-      backdrop-filter: blur(12px);
-      position: relative;
-      overflow: hidden;
     }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      top: -80px;
-      right: -40px;
-      width: 220px;
-      height: 220px;
-      background: radial-gradient(circle, rgba(216,155,25,0.14), transparent 68%);
-      pointer-events: none;
-    }
-
     .tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-block;
       padding: 8px 14px;
       border-radius: 999px;
-      background: var(--accent-soft);
-      color: #9b6b00;
+      background: rgba(246,196,83,0.12);
+      color: #ffe49c;
       font-size: 13px;
-      font-weight: 600;
-      border: 1px solid rgba(216,155,25,0.14);
+      border: 1px solid rgba(246,196,83,0.2);
     }
-
     h1 {
       margin: 18px 0 12px;
-      font-size: 40px;
+      font-size: 42px;
       line-height: 1.12;
       letter-spacing: -0.03em;
     }
-
     .sub {
-      max-width: 920px;
+      max-width: 860px;
       color: var(--muted);
-      font-size: 15px;
       line-height: 1.9;
+      font-size: 15px;
     }
-
-    .meta {
-      margin-top: 16px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .meta span {
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: rgba(255,255,255,0.55);
-      border: 1px solid var(--line);
-    }
-
-    .summary-grid {
+    .grid {
       margin-top: 24px;
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
     }
-
-    .metric {
-      background: rgba(255,255,255,0.7);
+    .card {
+      background: rgba(255,255,255,0.06);
       border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 18px;
-    }
-
-    .metric .label {
-      color: var(--muted);
-      font-size: 12px;
-      margin-bottom: 10px;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-    }
-
-    .metric .value {
-      font-size: 24px;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
-    .metric .hint {
-      color: #4d5a73;
-      font-size: 13px;
-      line-height: 1.7;
-    }
-
-    .section {
-      margin-top: 24px;
-      background: rgba(255,255,255,0.84);
-      border: 1px solid rgba(255,255,255,0.72);
-      border-radius: 24px;
+      border-radius: 22px;
+      padding: 24px;
       box-shadow: var(--shadow);
-      overflow: hidden;
     }
-
-    .section-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 16px;
-      padding: 24px 26px 18px;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-header h2 {
-      margin: 0;
+    .card h2 {
+      margin: 0 0 10px;
       font-size: 24px;
     }
-
-    .section-header p {
-      margin: 8px 0 0;
+    .card p {
+      margin: 0 0 16px;
       color: var(--muted);
-      font-size: 14px;
-      line-height: 1.7;
-    }
-
-    .badge {
-      padding: 8px 12px;
-      border-radius: 999px;
-      background: var(--green-soft);
-      color: #1b7b51;
-      font-size: 12px;
-      font-weight: 600;
-      border: 1px solid rgba(48,176,120,0.12);
-      white-space: nowrap;
-    }
-
-    .table-wrap { overflow: auto; }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 1160px;
-    }
-
-    th, td {
-      text-align: left;
-      vertical-align: top;
-      padding: 18px;
-      border-bottom: 1px solid var(--line);
-      font-size: 14px;
       line-height: 1.8;
+      font-size: 14px;
     }
-
-    th {
-      background: #fbfcfe;
-      color: #8a6510;
-      font-size: 12px;
-      letter-spacing: .05em;
-      text-transform: uppercase;
-      position: sticky;
-      top: 0;
-      z-index: 1;
-    }
-
-    tr:hover td { background: rgba(216,155,25,0.03); }
-
-    .brand {
-      font-weight: 800;
-      color: #172033;
-    }
-
     .chips {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+      margin-bottom: 18px;
     }
-
     .chip {
-      display: inline-flex;
-      align-items: center;
       padding: 6px 10px;
       border-radius: 999px;
-      background: rgba(23,32,51,0.05);
-      color: #36435b;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.08);
       font-size: 12px;
-      border: 1px solid rgba(23,32,51,0.06);
+      color: #e6edf9;
     }
-
-    .cards {
-      padding: 22px 26px 28px;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(246,196,83,0.2), rgba(125,179,255,0.15));
+      color: #fff3c5;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      border: 1px solid rgba(246,196,83,0.18);
     }
-
-    .card {
-      background: rgba(255,255,255,0.76);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 20px;
-    }
-
-    .card h3 {
-      margin: 0 0 12px;
-      font-size: 18px;
-    }
-
-    .card ul {
-      margin: 0;
-      padding-left: 18px;
-      color: #42506a;
-      line-height: 1.9;
-    }
-
-    .note {
-      padding: 0 26px 24px;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    footer {
-      margin-top: 22px;
-      padding: 22px 10px 0;
+    .footer {
+      margin-top: 18px;
       color: var(--muted);
       font-size: 13px;
       line-height: 1.8;
       text-align: center;
     }
-
-    @media (max-width: 980px) {
-      .summary-grid, .cards { grid-template-columns: 1fr; }
-      h1 { font-size: 30px; }
-      .container { width: min(100% - 20px, 1320px); }
-      .hero, .section { border-radius: 20px; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 32px; }
       .hero { padding: 24px; }
-      .section-header { padding: 20px 18px 16px; }
-      .cards { padding: 18px; }
-      .note { padding: 0 18px 20px; }
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="wrap">
     <section class="hero">
-      <div class="tag">公开分享版 · Jumia Nigeria Jewelry Research</div>
-      <h1>Jumia Nigeria 首饰竞店拆解报告</h1>
+      <div class="tag">Public Project Index</div>
+      <h1>Jumia Nigeria 首饰研究导航</h1>
       <p class="sub">
-        本报告聚焦 Jumia Nigeria 首饰类高曝光、高成交风格卖家样本，整理其主卖方向、价格带、标题风格、核心卖点、视觉表达与可借鉴动作。
-        适合用于首饰类目选品、店铺定位、页面优化和竞品研究交流。
+        这是一个面向 Jumia Nigeria 首饰方向的研究导航页，聚合了竞店拆解与亚马逊候选爆品清单，适合用于团队讨论、选品汇报与外部分享。
       </p>
-      <div class="meta">
-        <span>适用场景：Jumia Nigeria 首饰选品与店铺规划</span>
-        <span>研究维度：货盘结构 / 标题表达 / 卖点心智 / 场景化转化</span>
-        <span>版本：Public Share Edition</span>
-      </div>
-
-      <div class="summary-grid">
-        <div class="metric">
-          <div class="label">主流结构</div>
-          <div class="value">套装化</div>
-          <div class="hint">3件套、4件套、5件套是高频成交结构，单件不是主流打法。</div>
-        </div>
-        <div class="metric">
-          <div class="label">主色趋势</div>
-          <div class="value">Gold 优先</div>
-          <div class="hint">金色、显贵感、婚礼感是高频审美表达。</div>
-        </div>
-        <div class="metric">
-          <div class="label">信任表达</div>
-          <div class="value">Non Fade</div>
-          <div class="hint">不掉色、stainless steel、original quality 是关键转化词。</div>
-        </div>
-        <div class="metric">
-          <div class="label">转化驱动</div>
-          <div class="value">场景 + 折扣</div>
-          <div class="hint">Wedding / Party / Gift 场景与折扣价值感组合明显。</div>
-        </div>
-      </div>
     </section>
 
-    <section class="section">
-      <div class="section-header">
-        <div>
-          <h2>竞店拆解总表</h2>
-          <p>10 类高曝光店铺/品牌样本的主卖方向、表达方式和可借鉴点</p>
+    <section class="grid">
+      <article class="card">
+        <h2>竞店拆解报告</h2>
+        <p>聚焦 Jumia Nigeria 首饰类高曝光卖家，拆解其主卖方向、价格带、标题风格、核心卖点、视觉风格与可借鉴动作。</p>
+        <div class="chips">
+          <span class="chip">竞店研究</span>
+          <span class="chip">货盘结构</span>
+          <span class="chip">卖点表达</span>
+          <span class="chip">Jumia Nigeria</span>
         </div>
-        <div class="badge">可用于对标、汇报、分享</div>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>店铺/品牌</th>
-              <th>主卖方向</th>
-              <th>价格带特征</th>
-              <th>标题风格</th>
-              <th>核心卖点</th>
-              <th>视觉风格</th>
-              <th>适合借鉴点</th>
-              <th>需规避的问题</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><span class="brand">SXCHEN</span></td>
-              <td>4件套、5件套女性首饰套装</td>
-              <td>中低价到中价</td>
-              <td>直接型，强调件数、女性、金色</td>
-              <td><div class="chips"><span class="chip">套装完整</span><span class="chip">礼物感</span><span class="chip">金色搭配</span></div></td>
-              <td>套装陈列感强</td>
-              <td>适合参考其套装结构，适合作为主力成交款逻辑</td>
-              <td>避免只堆件数、不控材质和质感</td>
-            </tr>
-            <tr>
-              <td><span class="brand">U.S.A</span></td>
-              <td>优雅型女性项链耳环套装</td>
-              <td>中价偏上</td>
-              <td>Elegant / Original Quality / Ladies</td>
-              <td><div class="chips"><span class="chip">体面感</span><span class="chip">品质感</span><span class="chip">女性精致感</span></div></td>
-              <td>偏显贵感</td>
-              <td>适合借鉴品质感命名和包装表达</td>
-              <td>避免价格高但实物支撑不足</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Royal Gold</span></td>
-              <td>金色婚礼 / 正式场景首饰</td>
-              <td>中价到偏高价</td>
-              <td>Royal / Gold / Wedding / Never Fading</td>
-              <td><div class="chips"><span class="chip">金色</span><span class="chip">婚礼</span><span class="chip">不褪色</span></div></td>
-              <td>正式与场景感强</td>
-              <td>适合学习其金色心智聚焦</td>
-              <td>避免货盘过散，失去主定位</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Gold Best</span></td>
-              <td>金色女士时尚饰品</td>
-              <td>中价</td>
-              <td>Gorgeous / Boss Chic / Beautiful</td>
-              <td><div class="chips"><span class="chip">显贵</span><span class="chip">女性</span><span class="chip">场合佩戴</span></div></td>
-              <td>卖场式冲击</td>
-              <td>适合学习强销售型标题写法</td>
-              <td>避免标题夸大造成货不对版</td>
-            </tr>
-            <tr>
-              <td><span class="brand">UNIQUE</span></td>
-              <td>通用型完整套装</td>
-              <td>中价</td>
-              <td>High Quality / Complete Set / All Occasions</td>
-              <td><div class="chips"><span class="chip">全套齐</span><span class="chip">多场景</span><span class="chip">稳妥型</span></div></td>
-              <td>稳妥朴素</td>
-              <td>适合参考完整套装 + 多场景逻辑</td>
-              <td>避免普通到没有点击吸引力</td>
-            </tr>
-            <tr>
-              <td><span class="brand">CareU Shop</span></td>
-              <td>水晶、珍珠、彩色宴会款</td>
-              <td>中价到偏高价</td>
-              <td>Elegant / Crystal / Color / Accessory Set</td>
-              <td><div class="chips"><span class="chip">华丽感</span><span class="chip">颜色感</span><span class="chip">派对感</span></div></td>
-              <td>视觉更华丽</td>
-              <td>适合借鉴婚礼/派对视觉表达</td>
-              <td>避免过花，影响日常成交</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Fashion（白牌群）</span></td>
-              <td>基础首饰套装、大量铺货</td>
-              <td>低价到中价</td>
-              <td>关键词堆叠型</td>
-              <td><div class="chips"><span class="chip">低价</span><span class="chip">套装</span><span class="chip">多选择</span></div></td>
-              <td>商品杂但覆盖广</td>
-              <td>适合借鉴关键词覆盖和货盘宽度</td>
-              <td>避免沦为无差异低价铺货</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Luxury Collection</span></td>
-              <td>轻奢 / 正式款</td>
-              <td>中价到高价</td>
-              <td>Luxury / Elegant / Collection</td>
-              <td><div class="chips"><span class="chip">轻奢感</span><span class="chip">展示感</span><span class="chip">礼物感</span></div></td>
-              <td>更高级</td>
-              <td>适合借鉴店铺调性和展示线布局</td>
-              <td>避免把高价展示线当主走量线</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Gold &amp; Silver</span></td>
-              <td>按颜色和风格组织商品</td>
-              <td>中低价到中价</td>
-              <td>Gold / Silver / Women Jewelry</td>
-              <td><div class="chips"><span class="chip">颜色分类</span><span class="chip">系列感</span><span class="chip">覆盖广</span></div></td>
-              <td>颜色导向明显</td>
-              <td>适合借鉴系列化思路</td>
-              <td>避免颜色和风格过散</td>
-            </tr>
-            <tr>
-              <td><span class="brand">Trendy / Seller Rated / Trusted Seller</span></td>
-              <td>平台信任型热卖款</td>
-              <td>低价到中价</td>
-              <td>Trendy / Seller Rated / Trusted</td>
-              <td><div class="chips"><span class="chip">趋势</span><span class="chip">信任</span><span class="chip">平台背书</span></div></td>
-              <td>平台化销售</td>
-              <td>适合借鉴店铺评分、履约与信任建设</td>
-              <td>避免只做平台词，不做商品优化</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+        <a class="btn" href="./reports/competitor-breakdown.html">查看竞店拆解</a>
+      </article>
+
+      <article class="card">
+        <h2>亚马逊候选爆品清单</h2>
+        <p>基于亚马逊公开搜索信号筛出的首批候选商品，围绕女性、金色系、套装、轻奢感、婚礼/派对场景和 non-fade 卖点构建。</p>
+        <div class="chips">
+          <span class="chip">选品池</span>
+          <span class="chip">Amazon</span>
+          <span class="chip">Jumia 上架方向</span>
+          <span class="chip">首饰类目</span>
+        </div>
+        <a class="btn" href="./reports/amazon-candidates.html">查看候选清单</a>
+      </article>
     </section>
 
-    <section class="section">
-      <div class="section-header">
-        <div>
-          <h2>核心洞察</h2>
-          <p>这些竞店共同在卖什么，以及你为什么要关注它们</p>
-        </div>
-        <div class="badge">重点结论</div>
-      </div>
-      <div class="cards">
-        <div class="card">
-          <h3>01. 套装优先于单件</h3>
-          <ul>
-            <li>高曝光款以 3 件套、4 件套、5 件套为主。</li>
-            <li>套装更容易形成礼物感、婚礼感和“看起来值”。</li>
-            <li>适合 Jumia 这种移动端快速决策场景。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>02. 金色是主线审美</h3>
-          <ul>
-            <li>Gold、Royal Gold、Gold plated 是高频主色表达。</li>
-            <li>金色与显贵感、场合感、女性精致感天然绑定。</li>
-            <li>银色可补充，但不适合做主线。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>03. 标题偏卖货，不偏文艺</h3>
-          <ul>
-            <li>标题通常直接写材料、场景、件数和好处。</li>
-            <li>常见词：Elegant、Luxury、Bridal、Non Fading、Original Quality。</li>
-            <li>Jumia 首饰类更适合卖点直给。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>04. 场景是下单理由</h3>
-          <ul>
-            <li>Wedding、Party、Gift、Banquet、Ladies 等场景词非常高频。</li>
-            <li>用户不是只买饰品，而是在买场合和身份感。</li>
-            <li>场景越明确，转化越容易形成。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>05. 信任词反复出现</h3>
-          <ul>
-            <li>Non fade、Never fading、Stainless steel 是强转化词。</li>
-            <li>它们直击首饰类最大痛点：掉色、廉价感、耐用性差。</li>
-            <li>材质表达清晰，往往比空泛“高端”更有用。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>06. 折扣价值感很重要</h3>
-          <ul>
-            <li>高划线价、大折扣、Few units left 等信息非常常见。</li>
-            <li>这类类目很吃“占便宜 + 套装值感”的组合。</li>
-            <li>促销感是成交的一部分，不只是展示的一部分。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-header">
-        <div>
-          <h2>对店铺运营的直接启发</h2>
-          <p>如果要按竞店逻辑起盘，优先做这些动作</p>
-        </div>
-        <div class="badge">可执行建议</div>
-      </div>
-      <div class="cards">
-        <div class="card">
-          <h3>货盘结构建议</h3>
-          <ul>
-            <li>主力线：金色 4 件套、5 件套女性套装。</li>
-            <li>放量线：中低价 non-fade 基础金色套装。</li>
-            <li>调性线：婚礼 / 珍珠 / 锆石 / 宴会展示款。</li>
-            <li>测试线：文化风、beads/coral 小量试水。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>标题结构建议</h3>
-          <ul>
-            <li>核心词 + 材质/信任词 + 场景词 + 件数。</li>
-            <li>例如：Non Fade Gold Jewelry Set For Women, 4PCS Elegant Bridal Necklace Earrings Bracelet Ring。</li>
-            <li>优先让用户 3 秒内读懂商品价值。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>视觉表达建议</h3>
-          <ul>
-            <li>主图必须一眼看出金色、件数和价值感。</li>
-            <li>婚礼款重点做华丽感，日常款重点做轻奢感。</li>
-            <li>图片不仅要美，还要解决“值不值”问题。</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>最值得模仿的 5 个动作</h3>
-          <ul>
-            <li>模仿 SXCHEN 的套装结构。</li>
-            <li>模仿 Royal Gold 的金色心智聚焦。</li>
-            <li>模仿 Gold Best 的卖货型标题。</li>
-            <li>模仿 CareU Shop 的婚礼/派对视觉表达。</li>
-            <li>模仿 Trusted Seller 类卖家的信任感建设。</li>
-          </ul>
-        </div>
-      </div>
-      <div class="note">
-        最终结论：Jumia Nigeria 首饰类高曝光竞店，本质上都在卖 <strong>金色套装 + 场景感 + 非褪色信任点 + 折扣价值感</strong>。
-        对新卖家来说，品牌不是第一位，货盘结构、标题卖点和视觉表现才是第一位。
-      </div>
-    </section>
-
-    <footer>
-      <div>Jumia Nigeria Jewelry Competitor Breakdown · Public Share Edition</div>
-      <div>适合用于选品交流、团队讨论与店铺规划分享</div>
-    </footer>
+    <div class="footer">
+      Jumia Nigeria Jewelry Research Hub · Built for sharing and decision making
+    </div>
   </div>
 </body>
 </html>
