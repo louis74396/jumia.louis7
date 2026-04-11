@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jumia Nigeria 首饰亚马逊候选爆品清单</title>
+  <meta name="description" content="适合 Jumia Nigeria 销售的亚马逊首饰候选爆品清单，聚焦女性、金色系、套装、轻奢感、婚礼/派对场景与 non-fade 卖点。" />
+  <style>
+    :root {
+      --bg: #0b0f1b;
+      --bg-2: #11182b;
+      --panel: rgba(255,255,255,0.07);
+      --panel-strong: rgba(255,255,255,0.1);
+      --text: #f4f7fd;
+      --muted: #a7b2c7;
+      --line: rgba(255,255,255,0.1);
+      --gold: #f2c14e;
+      --pink: #ff9db2;
+      --green: #7ad9a7;
+      --blue: #7db3ff;
+      --shadow: 0 20px 60px rgba(0,0,0,0.35);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(242,193,78,0.16), transparent 26%),
+        radial-gradient(circle at top right, rgba(125,179,255,0.14), transparent 22%),
+        linear-gradient(180deg, #0b0f1b 0%, #0f172a 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      width: min(1360px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 60px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.05));
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -70px;
+      top: -70px;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(242,193,78,0.28), transparent 68%);
+      pointer-events: none;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(242,193,78,0.12);
+      color: #ffe49c;
+      border: 1px solid rgba(242,193,78,0.18);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: 42px;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .sub {
+      max-width: 960px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    .meta {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .meta span {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--line);
+      color: #dbe4f4;
+      font-size: 13px;
+    }
+
+    .summary-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .metric {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .metric .label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .metric .value {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .metric .hint {
+      color: #dbe4f4;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .section {
+      margin-top: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      padding: 24px 26px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .section-header p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .badge {
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(122,217,167,0.12);
+      color: #abefc5;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(122,217,167,0.18);
+      white-space: nowrap;
+    }
+
+    .cards {
+      padding: 22px 26px 28px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .chip {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: #e8eefb;
+      font-size: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(242,193,78,0.18), rgba(255,157,178,0.12));
+      border: 1px solid rgba(242,193,78,0.18);
+      color: #fff1bc;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .ranking {
+      padding: 22px 26px 28px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .rank-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+    }
+
+    .rank-no {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(242,193,78,0.16);
+      color: #ffe49c;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .rank-card h4 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .rank-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .list-block {
+      padding: 22px 26px 28px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .list-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .list-card h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .list-card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #dde5f4;
+      line-height: 1.85;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 1100px) {
+      .ranking { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    }
+
+    @media (max-width: 900px) {
+      .summary-grid, .cards, .list-block, .ranking { grid-template-columns: 1fr; }
+      h1 { font-size: 32px; }
+      .container { width: min(100% - 20px, 1360px); }
+      .hero, .section { border-radius: 20px; }
+      .hero { padding: 24px; }
+      .section-header { padding: 20px 18px 16px; }
+      .cards, .list-block, .ranking { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="tag">Public Share Edition · Amazon Candidate Pool for Jumia Nigeria</div>
+      <h1>Jumia Nigeria 首饰亚马逊候选爆品清单</h1>
+      <p class="sub">
+        这份清单基于亚马逊关键词搜索结果中排序靠前、Best Seller、Amazon’s Choice、以及高购买量信号的商品进行初筛，
+        用于构建 Jumia Nigeria 首饰类的第一轮选品池。筛选重点围绕女性优先、金色系优先、套装优先、轻奢感、婚礼/派对场景，以及 non-fade / anti-tarnish / stainless steel 等强信任卖点。
+      </p>
+      <div class="meta">
+        <span>框架：女性 / 金色 / 套装 / 场景 / Non Fade</span>
+        <span>用途：Jumia Nigeria 第一轮选品池</span>
+        <span>方法：基于公开搜索结果信号，不是站内深度评论抓取</span>
+      </div>
+
+      <div class="summary-grid">
+        <div class="metric">
+          <div class="label">选品优先级</div>
+          <div class="value">女性优先</div>
+          <div class="hint">以女性时尚饰品为主，不优先高客单珠宝。</div>
+        </div>
+        <div class="metric">
+          <div class="label">主色趋势</div>
+          <div class="value">Gold First</div>
+          <div class="hint">金色、轻奢感、显贵感，是当前更稳的方向。</div>
+        </div>
+        <div class="metric">
+          <div class="label">产品结构</div>
+          <div class="value">套装优先</div>
+          <div class="hint">项链 + 耳环 + 手链类套装，更适合 Jumia 成交逻辑。</div>
+        </div>
+        <div class="metric">
+          <div class="label">核心信任点</div>
+          <div class="value">Non Fade</div>
+          <div class="hint">不褪色、防水、不易过敏、stainless steel 是高频卖点。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>10 个候选爆品</h2>
+          <p>按公开搜索信号筛出的首批候选池，适合作为 Jumia Nigeria 上架参考</p>
+        </div>
+        <div class="badge">适合做第一轮测试</div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>1. WomenGifts Layered Gold Necklaces</h3>
+          <div class="chips"><span class="chip">14K Gold Plated</span><span class="chip">Waterproof</span><span class="chip">Tarnish-Free</span><span class="chip">Layered Necklace</span></div>
+          <p>适合日常、送礼、穿搭、约会。高频优点是看起来比价格更贵、层次感强、拍照好看。潜在问题是链条较细、可能缠绕。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>完全匹配“女性 + 金色 + 轻奢感”，图上效果强，适合做日常走量款。</p>
+          <a class="btn" href="https://www.amazon.com/WomenGifts-Necklaces-Stackable-Christmas-Waterproof/dp/B0FFTF9TCP" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>2. Gokeey Gold Bracelets Set</h3>
+          <div class="chips"><span class="chip">14K Gold Plated</span><span class="chip">Non Tarnish</span><span class="chip">Waterproof</span><span class="chip">Stackable</span></div>
+          <p>高频优点是套装感强、叠戴好看、礼物属性不错、日常友好。潜在问题是手围适配风险和扣件工艺风险。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>“显贵但不贵”的逻辑强，适合年轻女性、礼物场景、聚会场景。</p>
+          <a class="btn" href="https://www.amazon.com/Waterproof-Bracelets-Premium-Non-Tarnish-bracelets/dp/B0DRZJ6LBB" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>3. UOOANUO Clover 三件套</h3>
+          <div class="chips"><span class="chip">14K Gold Plated</span><span class="chip">Stainless Steel</span><span class="chip">Clover</span><span class="chip">3 PCS</span></div>
+          <p>优点是四叶草元素受欢迎、套装完整、礼物感强、可调节。风险在于同质化高、耳钉扣件稳定性要重点关注。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>幸运元素、金色感、礼物感都很强，是非常适合先测的款。</p>
+          <a class="btn" href="https://www.amazon.com/UOOANUO-Neckalce-Bracelet-Earring-Stainless/dp/B0D3LKKBV5" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>4. UOOANUO Clover 两件套</h3>
+          <div class="chips"><span class="chip">14K Gold Plating</span><span class="chip">Stainless Steel</span><span class="chip">Clover</span><span class="chip">2 PCS</span></div>
+          <p>优点是简单耐看，更适合日常佩戴，送礼也合适。风险是视觉冲击不如大套装，主图要求高。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>适合作为基础走量款，覆盖年轻女性的日常消费。</p>
+          <a class="btn" href="https://www.amazon.com/UOOANUO-Neckalce-Earring-Stainless-Jewelry/dp/B0CK71KK6N" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>5. ZIRPEARA 18K Gold Jewelry Set</h3>
+          <div class="chips"><span class="chip">18K Gold Plated</span><span class="chip">Stainless Steel</span><span class="chip">CZ + Pearl</span><span class="chip">Formal</span></div>
+          <p>高频优点是看起来更正式、更有质感，适合宴会与礼品。风险在于日常佩戴频次较低，需要场景图支撑价值感。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>适合宴会、婚礼、社交场景，可作为中高客单展示款。</p>
+          <a class="btn" href="https://www.amazon.com/ZIRPEARA-Plated-Stainless-Steel-Jewelry/dp/B0DBLFM272" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>6. EleQueen Bridal Jewelry Set</h3>
+          <div class="chips"><span class="chip">Bridal</span><span class="chip">Cubic Zirconia</span><span class="chip">Wedding</span><span class="chip">3 PCS</span></div>
+          <p>优点是视觉华丽、婚礼适配度高、拍照效果好。风险是场景限制明显，对包装和展示要求高。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>尼日利亚婚礼与派对文化强，这种产品适合作为场合型产品线单独测试。</p>
+          <a class="btn" href="https://www.amazon.com/stores/EleQueen/page/C0EB7573-8722-455F-8375-BB67BD0B0E0B" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>7. Hapibuy Crystal Bridal Set</h3>
+          <div class="chips"><span class="chip">Crystal</span><span class="chip">Rhinestone</span><span class="chip">Bridal</span><span class="chip">Party</span></div>
+          <p>优点是闪亮感强、婚礼和派对上镜、视觉吸引力高。风险是日常佩戴较少，掉钻和运输包装要重点关注。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>很适合宴会、婚礼、节庆、大促节点放量。</p>
+          <a class="btn" href="https://www.amazon.com/Hapibuy-Necklace-Earrings-Rhinestone-Bridesmaid/dp/B0DG2JQ26B" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>8. HAIAISO Bridal Crystal Set</h3>
+          <div class="chips"><span class="chip">AAA Rhinestone</span><span class="chip">Crystal</span><span class="chip">Hypoallergenic</span><span class="chip">Formal</span></div>
+          <p>优点是闪耀感强、婚礼用途明确、成套容易成交。风险是重量略高，合金底材近看可能掉档次。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>适合婚礼、晚宴和聚会场景，适合作为婚庆专线测试 SKU。</p>
+          <a class="btn" href="https://www.amazon.com/HAIAISO-Necklace-Bracelet-Rhinestone-Bridesmaid/dp/B0B4G7HLYC" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>9. TDBSOQI Dainty Gold Necklace Set</h3>
+          <div class="chips"><span class="chip">18K Gold Plated</span><span class="chip">Herringbone</span><span class="chip">Layered</span><span class="chip">Stackable</span></div>
+          <p>优点是层次丰富、时髦感强、轻奢风明显。风险是 layered chain 容易缠绕，偏细，需要更好实拍图支撑质感。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>更适合时尚女性和 IG / TikTok 审美，适合做年轻女性走量款。</p>
+          <a class="btn" href="https://www.amazon.com/TDBSOQI-Herringbone-Necklace-Necklaces-Layered/dp/B0DGP6GXGY" target="_blank">查看亚马逊链接</a>
+        </div>
+
+        <div class="card">
+          <h3>10. Yoosteel Gold Layered Necklace</h3>
+          <div class="chips"><span class="chip">14K Gold Plated</span><span class="chip">Paperclip Chain</span><span class="chip">Personalized</span><span class="chip">Adjustable</span></div>
+          <p>优点是个性化强、礼物属性好、时尚感稳。风险是字母类库存管理复杂，长尾字母可能滞销。</p>
+          <p><strong>适配 Jumia Nigeria：</strong>更适合作为补充款，不建议做主线，但适合情侣礼物方向。</p>
+          <a class="btn" href="https://www.amazon.com/Yoosteel-Necklaces-Layering-Paperclip-Personalized/dp/B08L3WDFCL" target="_blank">查看亚马逊链接</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>按 Jumia Nigeria 适配度排序</h2>
+          <p>最推荐优先测试的 5 个方向</p>
+        </div>
+        <div class="badge">建议优先投入</div>
+      </div>
+      <div class="ranking">
+        <div class="rank-card">
+          <div class="rank-no">1</div>
+          <h4>WomenGifts Layered Gold Necklaces</h4>
+          <p>日常走量潜力高，金色、轻奢、非褪色卖点齐全，社媒传播友好。</p>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">2</div>
+          <h4>UOOANUO Clover 三件套</h4>
+          <p>套装强、礼物属性强，金色 + 幸运元素更适合女性市场。</p>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">3</div>
+          <h4>Gokeey Gold Bracelets Set</h4>
+          <p>叠戴感强，高性价比，适合做搭配购买和礼物补充。</p>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">4</div>
+          <h4>ZIRPEARA 18K 正式款</h4>
+          <p>适合体面消费、宴会和礼赠，可作为中高客单展示线。</p>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">5</div>
+          <h4>Hapibuy / HAIAISO Bridal Set</h4>
+          <p>适合婚礼和派对线，在尼日利亚有明确的场景需求。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>接下来怎么用这批链接</h2>
+          <p>从选品、参数到风险控制的直接动作建议</p>
+        </div>
+        <div class="badge">可直接落地</div>
+      </div>
+      <div class="list-block">
+        <div class="list-card">
+          <h3>适合直接在 Jumia 上复刻的方向</h3>
+          <ul>
+            <li>金色 layered necklace</li>
+            <li>四叶草三件套 / 两件套</li>
+            <li>金色手链套装</li>
+            <li>婚礼水晶套装</li>
+            <li>珍珠 + 锆石轻奢套装</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>Jumia 上架参数建议</h3>
+          <ul>
+            <li>Main Material：stainless steel / alloy / brass / zircon / pearl</li>
+            <li>Plating：14K gold plated / 18K gold plated</li>
+            <li>Color：gold / silver / rose gold</li>
+            <li>Set Count：2 pcs / 3 pcs / 4 pcs</li>
+            <li>Style：trendy / bridal / party / elegant / luxury / classic</li>
+            <li>Occasion：daily / wedding / party / gift / date / office</li>
+            <li>Feature：non tarnish / waterproof / hypoallergenic / adjustable</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>首图文案建议</h3>
+          <ul>
+            <li>Non Fade</li>
+            <li>Waterproof</li>
+            <li>Gold Plated</li>
+            <li>Elegant Jewelry Set</li>
+            <li>Perfect for Wedding / Party / Gift</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>从用户评价角度要重点规避的问题</h3>
+          <ul>
+            <li>实物比图片廉价</li>
+            <li>掉色快</li>
+            <li>链条太细易断</li>
+            <li>耳环扣件松</li>
+            <li>包装太差，送礼感不足</li>
+            <li>尺寸不清楚，用户期望错位</li>
+            <li>婚礼款掉钻</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2>直接结论</h2>
+          <p>如果现在只选 3 个方向先在 Jumia Nigeria 测试</p>
+        </div>
+        <div class="badge">行动优先级</div>
+      </div>
+      <div class="list-block">
+        <div class="list-card">
+          <h3>方案 1，走量主力</h3>
+          <ul>
+            <li>WomenGifts 类 layered gold necklace</li>
+            <li>适合日常</li>
+            <li>好看</li>
+            <li>社媒友好</li>
+            <li>非褪色卖点强</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>方案 2，礼物主力</h3>
+          <ul>
+            <li>四叶草金色三件套</li>
+            <li>送礼感强</li>
+            <li>女性接受度高</li>
+            <li>容易成交</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>方案 3，场景主力</h3>
+          <ul>
+            <li>Bridal crystal jewelry set</li>
+            <li>婚礼 / 宴会 / 派对需求明确</li>
+            <li>适合做高视觉冲击</li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>下一步最推荐的动作</h3>
+          <ul>
+            <li>把这 10 个候选整理成 Jumia 可上架选品表</li>
+            <li>补上建议定价、主图卖点、标题模板、风险等级</li>
+            <li>这一步最实用，也最接近真正上架</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Jumia Nigeria Amazon Jewelry Candidate Pool · Public Share Edition</div>
+      <div>用于第一轮选品判断和上架方向筛选</div>
+    </footer>
+  </div>
+</body>
+</html>
